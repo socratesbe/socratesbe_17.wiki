@@ -5,4 +5,3 @@ Name              | Travelling by | Time of departure     | Comments
 ------------------|---------------|---------------------|-----------------------
 
 
-Tip: Tell taxi drivers to come to the church (french:Eglise) on Mont-Saint-Aubert, that should work better than an address.
