@@ -14,8 +14,8 @@ Help us organize and make the best out of SoCraTes Belgium 2017!
 * **[[Conference-feedback]]:** Feedback on the conference in general
 
 ### Travel
-* **[[By Car]]**
-* **[[By Public Transportation]]**
+* **[[By car]]**
+* **[[By public transport]]**
 * **[[Arrivals]]:** share a taxi or car on your way to the venue.
 * **[[Departures]]:** share a taxi or car on your way back from the conference.
 
