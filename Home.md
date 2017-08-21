@@ -21,4 +21,4 @@ Help us organize and make the best out of SoCraTes Belgium 2017!
 
 ### Room sharing
 
-If you want to register for a **single bed in a twin room**, you need to tell us with whom you want to share. Head to [[Room Sharing]] and put your name on the list. If you don't have anyone in mind, that's OK — just put your name down and we'll help you find a roommate.
+If you would like to register for a **single bed in a twin room**, you need to tell us with whom you want to share. Head to [[Room Sharing]] and put your name on the list. If you don't have anyone in mind, that's OK — just put your name down and we'll help you find a roommate.
