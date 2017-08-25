@@ -1,4 +1,4 @@
-Welcome to the socratesbe_17 wiki!
+Welcome to the socratesbe_17 wiki (it is currently still a work in progress)!
 
 Help us organize and make the best out of SoCraTes Belgium 2017!
 
