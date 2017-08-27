@@ -3,5 +3,6 @@ Taxi is needed from the hotel to the train station. Maybe people departing at ap
 
 Name              | Travelling by | Time of departure     | Comments
 ------------------|---------------|---------------------|-----------------------
+Lieven Doclo [@lievendoclo](https://twitter.com/lievendoclo) | car to Bruges | Sunday | 3 places available to Bruges or Ghent
 _Your name [@yourtwitter](https://twitter.com/yourtwitter)_ | _car/train/taxi_ | _e.g: 11:00 Sunday (to Brussels South)_ | _e.g: No strict schedule, happy to adapt to share a cab_
 
