@@ -13,6 +13,7 @@ Help us organize and make the best out of SoCraTes Belgium 2017!
 * **[[Session incubation]]:** share topics that you want to talk about, sessions you want to give, ...
 
 ### Travel
+* **[Venue](https://www.florealgroup.be/nl/page/la-roche.html)**
 * **[[By car]]**
 * **[[By public transport]]**
 * **[[Arrivals]]:** share a taxi or car on your way to the venue.
