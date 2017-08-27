@@ -5,7 +5,7 @@ Take the train to Marloie, where you can grab a bus that will take you to LA ROC
 ## General directions by train and bus
 
 ### Train
-To book a train or check the schedule, go to [BelgianRail](http://www.belgianrail.be/en/). Choose ** La Roche-en-Ardenne, La Roche-en-Ardenne** as destination.
+To book a train or check the schedule, go to [BelgianRail](http://www.belgianrail.be/en/). Choose **La Roche-en-Ardenne, La Roche-en-Ardenne** as destination.
 
 Tickets can be bought at the stations for the same price as online.
 
