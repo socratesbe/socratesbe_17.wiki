@@ -1,5 +1,5 @@
 Are you traveling by train? Maybe want to share your car?
-Taxi is needed from the train station to the hotel because the bus is very difficult.
+The bus is needed from the train station to the venue because a taxi will be expensive.
 Put your arrival information here:
 
 Name              | Travelling by | Time of arrival     | Comments
