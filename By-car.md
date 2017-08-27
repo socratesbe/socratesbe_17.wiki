@@ -1,10 +1,12 @@
 ### Address
 
-Avenue de Villez 6, 
-6980 La Roche-en-Ardenne, 
+La Place 2,
+7542 Tournai,
 BELGIUM
 
-The venue is a 20 minute drive from the N4 regional road, and is about a one and a half hour drive from Brussels Airport, and about a 3-hour drive from Calais.
+Venue Location: [MAP](http://tinyurl.com/gvajyge)
+
+The venue is a 10 minute drive from the E42 highway, and is about a 1-hour drive from Ghent or Lille, and about a 2-hour drive from Calais.
 
 ### Parking
 The venue has **free parking** for all attendees.
