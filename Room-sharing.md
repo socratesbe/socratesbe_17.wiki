@@ -2,7 +2,7 @@
 
 Room Member 1             | Room Member 2
 --------------------------|--------------------------
-Name       | Name
+Niels D.       | Thijs D.
 
 ### Need a roommate?
 
