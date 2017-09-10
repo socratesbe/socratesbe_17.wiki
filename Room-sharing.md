@@ -12,4 +12,4 @@ Room Member 1             | Room Member 2
 --------------------------|--------------------------
 Name       | Name
 Wouter De Rijck | ???
-Erik Talboom | Annelies De Meyere
+Annelies De Meyere | Erik Talboom
