@@ -3,6 +3,7 @@
 Room Member 1             | Room Member 2
 --------------------------|--------------------------
 Niels D.       | Thijs D.
+Annelies De Meyere | Erik Talboom
 
 ### Need a roommate?
 
@@ -12,4 +13,3 @@ Room Member 1             | Room Member 2
 --------------------------|--------------------------
 Name       | Name
 Wouter De Rijck | ???
-Annelies De Meyere | Erik Talboom
