@@ -1,3 +1,9 @@
+We have two types of rooms available for room sharing this year!
+We have a room or an apartment with 2 rooms available.
+
+Types:
+* Room
+* Apartment
 
 ### Got a roommate sorted already? Put your names down here:
 
