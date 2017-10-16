@@ -1,9 +1,9 @@
-We have two types of rooms available for room sharing this year!
-We have a room or an apartment with 2 rooms available.
+We have two ways of room sharing available for you this year!
+We have: 
+* a single bed in a twin room
+* an apartment with separate rooms but shared bathroom/toilet available.
 
-Types:
-* Room
-* Apartment
+If you already have a roommate or you are still looking for one, please don't forget to specify the type of room you would like (room or apartment).
 
 ### Got a roommate sorted already? Put your names down here:
 
