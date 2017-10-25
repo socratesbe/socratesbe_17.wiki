@@ -7,5 +7,5 @@ Name              | Travelling by | Time of arrival     | Comments
 Franzi [@singsalad](https://twitter.com/singsalad) | Eurostar and then car from London | Thursday afternoon | car full
 Francis B. [@6sko59](https://twitter.com/6sko59) | car from Lille | Thursday evening | place available
 Lieven Doclo [@lievendoclo](https://twitter.com/lievendoclo) | car from Antwerp (Devoxx) | Thursday 4 PM | 3 places available from Bruges or Ghent
-Wouter | Car from Ghent | Leaving Ghent around 17:00 | Picking up Aki in Brussels Airport hopefully around 18:00, 4-5 spots left
+Wouter [@ridingwolf](https://twitter.com/ridingwolf)| Car from Ghent | Leaving Ghent around 17:00 | Picking up Aki in Brussels Airport hopefully around 18:00, 4-5 spots left
 _Your name [@yourtwitter](https://twitter.com/yourtwitter)_ | _car/train/taxi_ | _e.g: 13:59 Thursday (Brussels South)_ | _e.g: No strict schedule, happy to adapt to share a cab_
