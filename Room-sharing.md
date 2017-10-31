@@ -19,4 +19,4 @@ Put your name down, either on your own or next to someone else.
 Room Member 1             | Type             | Room Member 2
 --------------------------|--------------------------|--------------------------
 Name      | Type | Name
-Wouter De Rijck | ? | ???
+Wouter De Rijck | appartment | Koen Metsu
