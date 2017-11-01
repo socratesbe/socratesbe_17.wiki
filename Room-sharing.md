@@ -12,6 +12,7 @@ Type             | Room Member 1             | Room Member 2
 ? | Niels D.       | Thijs D.
 ? | Annelies De Meyere | Erik Talboom
 apartment | Wouter De Rijck | Koen Metsu
+apartment | Aki | Raphael
 
 ### Need a roommate?
 
