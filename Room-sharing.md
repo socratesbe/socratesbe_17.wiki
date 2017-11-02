@@ -9,7 +9,7 @@ If you already have a roommate or you are still looking for one, please don't fo
 
 Type             | Room Member 1             | Room Member 2
 --------------------------|--------------------------|--------------------------
-? | Niels D.       | Thijs D.
+apartment | Niels D.       | Thijs D.
 ? | Annelies De Meyere | Erik Talboom
 apartment | Wouter De Rijck | Koen Metsu
 apartment | Aki | Raphael
