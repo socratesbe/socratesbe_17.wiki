@@ -24,4 +24,5 @@ Room Member 1             | Type             | Room Member 2
 --------------------------|--------------------------|--------------------------
 Name      | Type | Name
 Hendrik De Vloed| apartment | *
+BACQUET Francis | apartment | *
 
