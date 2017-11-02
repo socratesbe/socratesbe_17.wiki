@@ -14,6 +14,7 @@ Type             | Room Member 1             | Room Member 2
 apartment | Wouter De Rijck | Koen Metsu
 apartment | Aki | Raphael
 apartement | Ludo Pradel | Fred Boisguérin
+apartment | Thomas Coopman | Michel Grootjans
 
 ### Need a roommate?
 
