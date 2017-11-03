@@ -4,7 +4,7 @@ Put your arrival information here:
 
 Name              | Travelling by | Time of arrival     | Comments
 ------------------|---------------|---------------------|-----------------------
-Franzi [@singsalad](https://twitter.com/singsalad) | Eurostar and then car from London | Thursday afternoon | car full
+Franzi [@singsalad](https://twitter.com/singsalad) | Eurostar and then car from London | Thursday afternoon | 3 places available in the car
 Francis B. [@6sko59](https://twitter.com/6sko59) | car from Lille | Thursday evening | place available
 Lieven Doclo [@lievendoclo](https://twitter.com/lievendoclo) | car from Antwerp (Devoxx) | Thursday 4 PM | 3 places available from Bruges or Ghent
 Wouter [@ridingwolf](https://twitter.com/ridingwolf)| Car from Ghent | Leaving Ghent around 17:00 | Picking up Aki, Raphael & Lucas in Brussels Airport hopefully around 18:00, 2-3 spots left
