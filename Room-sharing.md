@@ -15,7 +15,6 @@ apartment | Wouter De Rijck | Koen Metsu
 apartment | Aki | Raphael
 apartement | Ludo Pradel | Fred Boisguérin
 apartment | Clément B | Vincent J
-
 apartment | Thomas Coopman | Michel Grootjans
 apartment | Franzi | Chris
 
