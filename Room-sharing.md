@@ -17,6 +17,7 @@ apartement | Ludo Pradel | Fred Boisguérin
 apartment | Clément B | Vincent J
 apartment | Thomas Coopman | Michel Grootjans
 apartment | Franzi | Chris
+apartment | Antoine V | Amélie C
 
 ### Need a roommate?
 
