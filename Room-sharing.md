@@ -18,6 +18,7 @@ apartment | Clément B | Vincent J
 apartment | Thomas Coopman | Michel Grootjans
 apartment | Franzi | Chris
 apartment | Antoine V | Amélie C
+apartment | Hendrik De Vloed | BACQUET Francis
 
 ### Need a roommate?
 
@@ -26,6 +27,5 @@ Put your name down, either on your own or next to someone else.
 Room Member 1             | Type             | Room Member 2
 --------------------------|--------------------------|--------------------------
 Name      | Type | Name
-Hendrik De Vloed| apartment | *
-BACQUET Francis | apartment | *
+*| apartment | *
 
