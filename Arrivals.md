@@ -10,4 +10,5 @@ Lieven Doclo [@lievendoclo](https://twitter.com/lievendoclo) | car from Antwerp 
 Wouter [@ridingwolf](https://twitter.com/ridingwolf)| Car from Ghent | Leaving Ghent around 17:00 | Picking up Aki, Raphael & Lucas in Brussels Airport hopefully around 18:00, 2-3 spots left
 Niels D. [@ndequeker](https://twitter.com/ndequeker) | Car from Haarlem | Leaving Haarlem on Thursday around 10AM, driving via Gent, arrival planned around 4PM | 3 places available
 Houssam F. [@houssamfakih](https://twitter.com/houssamfakih) | Thalys from Paris To Brussels then Train/Bus | Arriving at Brussels on Thursday at 13h41| 
+Vincent J. [@jumijums](https://twitter.com/jumijums) | Train | Marche-en-Famene at 16h18 | would be glad if someone arriving by car can pick me up at the station
 _Your name [@yourtwitter](https://twitter.com/yourtwitter)_ | _car/train/taxi_ | _e.g: 13:59 Thursday (Brussels South)_ | _e.g: No strict schedule, happy to adapt to share a cab_
