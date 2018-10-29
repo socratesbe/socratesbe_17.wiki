@@ -28,5 +28,6 @@ Room Member 1             | Type             | Room Member 2
 --------------------------|--------------------------|--------------------------
 Name      | Type | Name
 Leszek Manicki | apartment | *
+Bruno Veronesi | apartment | *
 *| apartment | *
 
