@@ -12,6 +12,7 @@ Help us organize and make the best out of SoCraTes Belgium 2017!
 * **[Code of Conduct](http://socratesbe.org/#codeofconduct)**
 * **[Sessions / openspaceorg](https://openspaceorg.github.io/)**
 * **[[Session incubation]]:** share topics that you want to talk about, sessions you want to give, ...
+* **[[Session outcomes]]:** post session outcomes and links here
 
 ### Travel
 * **[Venue](https://www.florealgroup.be/nl/page/la-roche.html)**
